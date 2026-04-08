@@ -1,0 +1,62 @@
+body {
+ font-family: 'Segoe UI', sans-serif;
+ display: flex;
+ justify-content: center;
+ padding: 50px;
+ background-color: #f0f2f5;
+}
+
+.container {
+ background: white;
+ padding: 2rem;
+ border-radius: 12px;
+ box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+ width: 350px;
+ text-align: center;
+}
+
+.section {
+ margin-bottom: 25px;
+ padding-bottom: 15px;
+ border-bottom: 1px solid #eee;
+}
+
+input {
+ padding: 8px;
+ width: 80%;
+ border: 1px solid #ccc;
+ border-radius: 4px;
+}
+
+.box {
+ width: 150px;
+ height: 150px;
+ background-color: #e74c3c; /* Cor original (Vermelho) */
+ margin: 10px auto;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ color: white;
+ font-weight: bold;
+ border-radius: 8px;
+ transition: background-color 0.3s; /* Transição suave */
+ cursor: crosshair;
+}
+
+/* Classe que será aplicada via JS ou CSS Hover */
+.box.active {
+ background-color: #3498db; /* Azul */
+}
+
+.btn-danger {
+ background-color: #333;
+ color: white;
+ border: none;
+ padding: 10px 20px;
+ border-radius: 5px;
+ cursor: pointer;
+}
+
+.btn-danger:hover {
+ background-color: #000;
+}
