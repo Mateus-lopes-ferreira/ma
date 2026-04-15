@@ -1,0 +1,18 @@
+💻 Título do Seu Projeto (Ex: Simulador XPTO)
+Breve descrição do que o seu projeto faz. (Este é um projeto de front-end com o objetivo de que o cliente consiga realizar a compra do ingresso e automaticamente some o total a pagar, e você consegue fazer uma avaliação do filme que assistiu ).
+
+🛠️ Tecnologias Utilizadas
+HTML5 (Semântica e Acessibilidade)
+CSS3 (Estilização e Feedback Visual)
+JavaScript (Manipulação de DOM e Eventos)
+
+📁 Estrutura do Projeto
+O projeto foi organizado seguindo boas práticas de mercado: / ├── index.html └── src/ ├── styles/ (Estilos da página) ├── scripts/ (Lógica de interação) └── images/ (Ativos visuais)
+
+🚀 Funcionalidades Implementadas
+Interatividade Visual: Ao você passar o mouse, as luzes são apagadas e entra no modo cinema 
+Saudação Dinâmica: Recebe uma mensagem de boas vindas dependendo do horario que entrar, Tanto quanto de manhã, tarde e noite
+Cálculo em Tempo Real: Assim que você assiste o filme pode fazer uma avalição deles.
+Injeção de Conteúdo: Faz a soma dos ingressos inseridos que você quer, e faz a soma automaticamente do valor a ser pago utilizando manipulação de DOM.
+👨‍💻 Autor
+[Seu Nome Completo] [Seu LinkedIn ou GitHub]
